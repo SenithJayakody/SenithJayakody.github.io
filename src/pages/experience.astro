@@ -32,6 +32,8 @@ import { url } from '../utils/paths';
     .wide{height:auto}
     .membership{--logo-size:72px;align-items:center}
     .membership p{margin:0}
+    .registration{--logo-size:128px;margin-top:1rem}
+    @media(max-width:600px){.membership.registration{--logo-size:100px}}
     .iesl{height:auto}
     @media(max-width:600px){.record-wide{grid-template-columns:minmax(0,1fr);--logo-size:170px}.membership{--logo-size:60px}}
   </style>
@@ -44,13 +46,22 @@ import { url } from '../utils/paths';
       <h2>Work and Research Experience</h2>
       <article class="item record"><img class="org-logo farbe" src={url('/images/organizations/farbe.webp')} alt="FARBE Technologies logo" width="76" height="76" /><div><h3>AI Research and Development Engineer</h3><p><a class="organization-link" href="https://farbetechnologies.ai/" target="_blank" rel="noopener noreferrer" aria-label="FARBE Technologies (Pvt) Ltd. (opens in a new tab)">FARBE Technologies (Pvt) Ltd.<span class="external-icon" aria-hidden="true">↗</span></a></p><span class="date">August 2026 — Present</span><p>Developing and evaluating AI-based signal and image processing methods for research and industrial applications, integrating machine-learning approaches with practical engineering requirements.</p></div></article>
       <article class="item record">
+        <img class="org-logo" src={url('/images/organizations/peradeniya.webp')} alt="University of Peradeniya logo" width="84" height="84" />
+        <div>
+          <h3>Adjunct Teaching Assistant</h3>
+          <p>Department of Electrical and Electronic Engineering · <a class="organization-link" href="https://www.pdn.ac.lk/" target="_blank" rel="noopener noreferrer">University of Peradeniya, Sri Lanka</a></p>
+          <span class="date">November 2026 — Present</span>
+          <p>Conducting tutorials, preparing instructional materials, and grading assignments for Advanced Signal Processing.</p>
+        </div>
+      </article>
+      <article class="item record">
         <img class="org-logo" src={url('/images/organizations/marc.webp')} alt="MARC logo" width="84" height="84" />
         <div>
           <h3><a class="organization-link" href="https://pdnmarc.github.io/" target="_blank" rel="noopener noreferrer">Multidisciplinary AI Research Centre (MARC)</a></h3>
           <p>University of Peradeniya</p>
           <p class="date">Research involvement · June 2023 — Present</p>
           <ul>
-            <li><strong>Volunteer Researcher</strong> · August 2026 — Present</li>
+            <li><strong>Adjunct Researcher</strong> · August 2026 — Present</li>
             <li><strong>Research Assistant</strong> · August 2025 — July 2026</li>
             <li><strong>Volunteer Researcher</strong> · June 2023 — July 2025</li>
           </ul>
@@ -69,8 +80,15 @@ import { url } from '../utils/paths';
       <article class="item"><span class="date">2023</span><h3>Second Place — ACES Hackathon</h3><p>Healthcare Category, University of Peradeniya.</p></article>
       <article class="item"><span class="date">2022</span><h3>Fourth Place — IESL RoboGames</h3><p>University Category.</p></article>
 
-  <h2>Professional Memberships</h2>
+  <h2>Professional Memberships &amp; Registration</h2>
   <div class="record membership"><img class="org-logo iesl" src={url('/images/organizations/iesl.webp')} alt="Institution of Engineers, Sri Lanka logo" width="72" height="89" /><p>Associate Member — <a href="https://www.iesl.lk/" target="_blank" rel="noopener noreferrer">Institution of Engineers, Sri Lanka (IESL)</a></p></div>
+  <div class="record membership registration">
+    <img class="org-logo wide" src={url('/images/organizations/ecsl.png')} alt="Engineering Council, Sri Lanka logo" width="128" />
+    <div>
+      <p>Registered Associate Engineer (AEng) — <a href="https://www.ecsl.gov.lk/" target="_blank" rel="noopener noreferrer">Engineering Council, Sri Lanka (ECSL)</a></p>
+      <a href={url('/documents/ecsl-registration-certificate.pdf')}>View Certificate</a>
+    </div>
+  </div>
 </main>
 <Footer />
 </body>
